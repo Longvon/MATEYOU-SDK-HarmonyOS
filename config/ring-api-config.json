@@ -1,0 +1,9 @@
+{
+  "authBaseUrl": "",
+  "apiBaseUrl": "",
+  "appName": "",
+  "language": "zh",
+  "timeZone": "Asia/Shanghai",
+  "appVersion": "",
+  "timeoutMs": 15000
+}
