@@ -1,0 +1,22 @@
+{
+  "serviceUuid": "8653000a-43e6-47b7-9cb0-5fc21d4ae340",
+  "writeCharacteristicUuid": "8653000c-43e6-47b7-9cb0-5fc21d4ae340",
+  "notifyCharacteristicUuid": "8653000b-43e6-47b7-9cb0-5fc21d4ae340",
+  "writeType": "write",
+  "temperatureCommand": 81,
+  "timeoutMs": 10000,
+  "connectTimeoutMs": 8000,
+  "connectRetries": 1,
+  "autoReconnect": true,
+  "reconnectMaxAttempts": 3,
+  "reconnectBaseDelayMs": 1000,
+  "reconnectMaxDelayMs": 30000,
+  "scanRecoveryEnabled": true,
+  "measurementTimeoutMs": 75000,
+  "maxWriteBytes": 20,
+  "historyLayout": "raw",
+  "historyLengthMode": "payload",
+  "allowFactoryCommands": false,
+  "scanServiceUuid": "8ec9000a-f315-4f60-9fb8-838830daea50",
+  "protocolProfile": "longvon"
+}
