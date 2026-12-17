@@ -1,4 +1,0 @@
-platform=harmony
-sdk_version=0.5.5
-format=bytecode-har
-artifact=har/v19-ring-sdk-0.5.5.har
